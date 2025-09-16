@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+.bg {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    object-position: top;
+    filter: hue-rotate(210deg) opacity(0.1);
+    z-index: -1;
+
+}
+
+.menu {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 1px 1px 20px #aaa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    text-align: center;
+    
+
+}
+
+.menu img {
+    width: 40px;
+    transition: 0.3s;
+    
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 400px;
+}
+.menu-nav a:hover img {
+    transform: translateX(20px) rotate(15deg);
+}
+.main-title {
+    color: #a1bdff;
+    box-shadow: 0 10px 20px rgb(71, 71, 71);
+    width: fit-content;
+    margin: auto;
+    background-color: white;
+    padding: 10px 30px;
+    border-radius: 0 0 10px 10px ;
+}
+.menu-logo {
+    text-decoration: none;
+    color: #a1bdff;
+}
+.header {
+    padding-left: 90px;
+}
+.facts {
+    height: 250px;
+    display: flex;
+    margin: 150px 0;
+   
+}
+.facts-left {
+    width: 50%;
+    height: 100%;
+    background: url("images/intro2.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 0 20px 20px 0;
+}
+.facts-left-title {
+    
+}
+.facts-right {
+    display: flex;
+    width: 50%;
+    height: 100%;
+}
+.facts-right-content {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    list-style: none;
+    align-items: center;
+
+}
+.facts-right-content li {
+    background-color: #e5ffe5;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+.plants {
+    padding-left: 90px;
+    margin-bottom: 100px;
+}
+.section-title {
+    text-align: center;
+margin: 30px 0;
+}
+.section-title img {
+    width: 30px;
+
+    
+}
+.plants-content {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+.plants-item {
+    width: 300px;
+    height: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 20px;
+    /* Padding and border radius for picture as on template */
+}
+.plants-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+position: absolute;
+border-radius: 20px;
+}
+.plants-text {
+    position: relative;
+    z-index: 3;
+    background: white;
+    opacity: 0.7;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 30px;
+}
+.learn-about {
+    padding-left: 90px;
+    margin-bottom: 130px;
+}
+.learn-about-content {
+    display: flex;
+    width: 100%;
+}
+.learn-about-item {
+width: 33.33%;
+height: 210px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.learn-about-text {
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+}
+.learn-about-internet {
+    background: url("images/internet.jpg") center/cover no-repeat;
+}
+.learn-about-events {
+    background: url("images/events.jpg") center/cover no-repeat;
+}
+.learn-about-friends {
+    background: url("images/friends.jpg") center/cover no-repeat;
+}
+.learn-recycle {
+    padding-left: 90px;
+    margin-bottom: 100px;
+}
+.recycle-content {
+    height: 250px;
+    display: flex;
+    background-color: white;
+}
+.recycle-left {
+    background: url("images/land0.jpg") center/cover no-repeat;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 0 20px 20px 0;
+}
+.recycle-image {
+    height: 30%;
+}
+.recycle-right {
+    text-align: center;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+}
+.recycle-text {
+}
+.reg-form {
+    padding-left: 90px;
+    margin-bottom: 100px;
+    
+}
+.section-title {
+}
+.reg-input {
+    width: 100%;
+margin-bottom: 50px;
+padding: 10px;
+outline: none;
+border:1px solid rgb(196, 196, 196) ;
+}
+.reg-btn {
+    font-size: 20px;
+    padding: 10px 30px;
+    background: white;
+    border-radius: 45px;
+    border: none;
+    outline: none;
+    box-shadow: 0 5px 10px grey ;
+    display: block;
+    margin: auto;
+}
+.reg-btn img{
+    width: 30px;
+
+}
+.form-body {
+    width: 70%;
+    margin: auto;
+}
+
+
+
+
